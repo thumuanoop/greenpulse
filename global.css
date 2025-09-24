@@ -1,0 +1,102 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 160 21% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 160 21% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 21% 12%;
+
+    --primary: 142 71% 29%; /* emerald-700 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 143 63% 96%; /* light green tint */
+    --secondary-foreground: 160 21% 18%;
+
+    --muted: 152 28% 95%;
+    --muted-foreground: 162 13% 35%;
+
+    --accent: 151 55% 41%; /* green accent */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 142 71% 29%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 160 21% 12%;
+    --sidebar-primary: 142 71% 29%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 143 63% 96%;
+    --sidebar-accent-foreground: 160 21% 18%;
+    --sidebar-border: 150 20% 88%;
+    --sidebar-ring: 142 71% 29%;
+  }
+
+  .dark {
+    --background: 160 21% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 160 21% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 160 21% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 142 72% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 160 21% 16%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 160 18% 18%;
+    --muted-foreground: 151 13% 70%;
+
+    --accent: 151 55% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 18% 18%;
+    --input: 160 18% 18%;
+    --ring: 142 71% 45%;
+    --sidebar-background: 160 21% 10%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 142 72% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 18% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 160 18% 18%;
+    --sidebar-ring: 142 72% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
